@@ -1,4 +1,5 @@
 import os
+
 import mysql.connector
 
 ROOT_PASSWORD = os.getenv("MYSQL_ROOT_PASSWORD", "")
